@@ -9,7 +9,6 @@
     - flight route and position tracking
 - planned
     - _head free (soon)_
-    - flight plan for programmed flight
 
 ## Play Store
 - download it [here](https://play.google.com/store/apps/details?id=com.pinggusoft.aTelloPilot)
