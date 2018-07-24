@@ -7,8 +7,7 @@
     - face tracking
     - head tracking
     - flight route and position tracking
-- planned
-    - _head free (soon)_
+    - head free (_from V0.2_)
 
 ## Play Store
 - download it [here](https://play.google.com/store/apps/details?id=com.pinggusoft.aTelloPilot)
