@@ -1,6 +1,7 @@
 ### GameSir T1D support
 Gamesir T1D is not a generic game controller so it is not detected as a game controller on Android devices.
 DJI mentioned it is only working with Tello app.
+
 [[DJI store] Gamesir T1d controller can only be used with Tello. This is a customized controller for UAV flight, not for game operation.](https://store.dji.com/product/gamesir-remote-controller)
 
 I think it can be supported as Parrot FlyPad once I decode BLE packets.
