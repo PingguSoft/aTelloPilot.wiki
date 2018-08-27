@@ -1,4 +1,4 @@
-# 1.Icons & images
+# 1. Icons & images
 
 ![ic](http://icons.iconarchive.com/icons/iconarchive/red-orb-alphabet/32/Number-1-icon.png)![ic](http://icons.iconarchive.com/icons/iconarchive/red-orb-alphabet/32/Number-2-icon.png)![ic](http://icons.iconarchive.com/icons/iconarchive/red-orb-alphabet/32/Number-3-icon.png)![ic](http://icons.iconarchive.com/icons/iconarchive/red-orb-alphabet/32/Number-4-icon.png)![ic](http://icons.iconarchive.com/icons/iconarchive/red-orb-alphabet/32/Number-5-icon.png)![ic](http://icons.iconarchive.com/icons/iconarchive/red-orb-alphabet/32/Number-6-icon.png)![ic](http://icons.iconarchive.com/icons/iconarchive/red-orb-alphabet/32/Number-7-icon.png)![ic](http://icons.iconarchive.com/icons/iconarchive/red-orb-alphabet/32/Number-8-icon.png)
  - Red Orb Alphabet Icons (by IconArchive.com)
