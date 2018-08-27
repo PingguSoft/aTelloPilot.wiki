@@ -1,5 +1,23 @@
 # aTelloPilot Version History
 
+## Version 0.5
+1. **`audio recording`** supported (default:off) 
+    - Tello video stream + audio from device microphone for MP4 video format 
+    - [Click here to go to the item in the Settings](https://github.com/PingguSoft/aTelloPilot/wiki/02.-Settings#g-audio-recording-available-from-v-05-release)
+2. **`GameSir T1D`** controller supported 
+    - GameSir T1D can be registered in Settings 
+    - [Click here to go to the item in the Settings](https://github.com/PingguSoft/aTelloPilot/wiki/02.-Settings#e-flypadgamesir-gamesir-available-from-v-05-release)
+3. yaw control option in face tracking supported 
+    - if you move left or right, Tello can turn its heading to focus you 
+    - [Click here to go to the item in the Settings](https://github.com/PingguSoft/aTelloPilot/wiki/06.-Face-tracking#tracking-mode)
+4. improved head free 
+    - even if you move or turn while head free is enabled, it always works 
+
+5. minor changes 
+    - video startup option added in Settings  
+    - fix PS4 left stick issue 
+    - route grid scale increase 
+
 ## Version 0.4
 1. **`Disable auto connection`** in Settings for registration skip (default:off)
     - if your device can not scan WiFi even though **`Location`** service is turned on
