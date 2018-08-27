@@ -4,15 +4,15 @@
  - Red Orb Alphabet Icons (by IconArchive.com)
  - Icons made by [Devotopia.com](Devotopia.com) from  [IconArchive.com]("https://www.iconarchive.com/) is licensed by [Creative Commons BY 3.0](http://creativecommons.org/licenses/by/3.0/) CC 3.0
 
- ![ic](http://icons.iconarchive.com/icons/hopstarter/soft-scraps/32/Button-Blank-Gray-icon.png)![ic](http://icons.iconarchive.com/icons/hopstarter/soft-scraps/32/Button-Blank-Green-icon.png)![ic](http://icons.iconarchive.com/icons/hopstarter/soft-scraps/32/Button-Blank-Blue-icon.png)![ic](http://icons.iconarchive.com/icons/hopstarter/soft-scraps/32/Button-Blank-Red-icon.png)
+![ic](http://icons.iconarchive.com/icons/hopstarter/soft-scraps/32/Button-Blank-Gray-icon.png)![ic](http://icons.iconarchive.com/icons/hopstarter/soft-scraps/32/Button-Blank-Green-icon.png)![ic](http://icons.iconarchive.com/icons/hopstarter/soft-scraps/32/Button-Blank-Blue-icon.png)![ic](http://icons.iconarchive.com/icons/hopstarter/soft-scraps/32/Button-Blank-Red-icon.png)
  - Button Blank Gray Icon, Button Blank Green Icon, Button Blank Blue Icon, Button Blank Red Icon (by IconArchive.com)
  - Icons made by [Hopstarter](http://www.iconarchive.com/artist/hopstarter.html) from  [IconArchive.com]("https://www.iconarchive.com/) is licensed by [CC Attribution-No Derivative 4.0](http://creativecommons.org/licenses/by-nd/4.0/)
 
- ![ic](http://icons.iconarchive.com/icons/dtafalonso/android-lollipop/32/Camera-Moto-icon.png)
+![ic](http://icons.iconarchive.com/icons/dtafalonso/android-lollipop/32/Camera-Moto-icon.png)
  - Camera Moto Icon (by IconArchive.com)
  - Icons made by [dtafalonso](Devotopia.com) from  [IconArchive.com]("https://www.iconarchive.com/) is licensed by [CC Attribution-No Derivative 4.0](http://creativecommons.org/licenses/by-nd/4.0/)
  
- ![ic](http://icons.iconarchive.com/icons/papirus-team/papirus-mimetypes/32/video-x-generic-icon.png)
+![ic](http://icons.iconarchive.com/icons/papirus-team/papirus-mimetypes/32/video-x-generic-icon.png)
  - Video x generic Icon (by IconArchive.com)
  - Icons made by [Papirus Development Team](http://www.iconarchive.com/artist/papirus-team.html) from  [IconArchive.com]("https://www.iconarchive.com/) is licensed by [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
@@ -39,7 +39,3 @@
 ![ic](http://icons.iconarchive.com/icons/icons8/windows-8/32/Network-Wifi-icon.png)
  - Network Wifi Icon (by IconArchive.com)
  - Icons made by [Icons8](http://www.iconarchive.com/artist/icons8.html) from  [IconArchive.com]("https://www.iconarchive.com/) is licensed by [Creative Commons Attribution-NoDerivs 3.0 Unported](https://creativecommons.org/licenses/by-nd/3.0/) 
- 
-![ic](https://image.flaticon.com/icons/png/32/890/890336.png)
- - Shutter free icon
- - Icons made by [Wallec](http://www.iconarchive.com/artist/wwalczyszyn.html) from  [www.flaticon.com](href="https://www.flaticon.com/) is licensed by [Creative Commons BY 3.0](http://creativecommons.org/licenses/by/3.0/) CC 3.0 BY 
