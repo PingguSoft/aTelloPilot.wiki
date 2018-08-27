@@ -16,8 +16,8 @@
  - Video x generic Icon (by IconArchive.com)
  - Icons made by [Papirus Development Team](http://www.iconarchive.com/artist/papirus-team.html) from  [IconArchive.com]("https://www.iconarchive.com/) is licensed by [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
 
-![ic](https://image.flaticon.com/icons/png/32/1081/1081024.png)![ic](https://image.flaticon.com/icons/png/32/930/930706.png) ![ic](https://image.flaticon.com/icons/png/32/684/684908.png)![ic](https://image.flaticon.com/icons/png/32/614/614563.png)![ic](https://image.flaticon.com/icons/png/32/957/957227.png)![ic](https://image.flaticon.com/icons/png/32/957/957316.png)![ic](https://image.flaticon.com/icons/png/32/1070/1070889.png)
-- Dictionary free icon, Face recognition free icon, Placeholder free icon, Gamepad free icon, Plus free icon, Minus free icon, Rotate free icon
+![ic](https://image.flaticon.com/icons/png/32/1081/1081024.png)![ic](https://image.flaticon.com/icons/png/32/930/930706.png) ![ic](https://image.flaticon.com/icons/png/32/684/684908.png)![ic](https://image.flaticon.com/icons/png/32/772/772269.png)![ic](https://image.flaticon.com/icons/png/32/957/957227.png)![ic](https://image.flaticon.com/icons/png/32/957/957316.png)![ic](https://image.flaticon.com/icons/png/32/1070/1070889.png)![ic](https://image.flaticon.com/icons/png/32/946/946237.png)![ic](https://image.flaticon.com/icons/png/32/430/430117.png)![ic](https://image.flaticon.com/icons/png/32/1045/1045148.png)![ic](https://image.flaticon.com/icons/png/32/841/841361.png)![ic](https://image.flaticon.com/icons/png/32/507/507068.png)
+- Dictionary free icon, Face recognition free icon, Placeholder free icon, Joystick free icon, Plus free icon, Minus free icon, Rotate free icon, Send free icon, Closed free icon, Settings free icon,  Lens free icon
 - Icons made by [Freepik](http://www.freepik.com) from  [www.flaticon.com](href="https://www.flaticon.com/) is licensed by [Creative Commons BY 3.0](http://creativecommons.org/licenses/by/3.0/) CC 3.0 BY
 
 ![ic](https://image.flaticon.com/icons/png/32/179/179778.png)![ic](https://image.flaticon.com/icons/png/32/179/179968.png)
