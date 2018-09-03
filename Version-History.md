@@ -1,5 +1,9 @@
 # aTelloPilot Version History
 
+## Version 0.5.1
+1. **`hot fix`** flight menu enablement bug fix 
+    - permissions on Android 5.0 (Lollipop) fix
+
 ## Version 0.5
 1. **`audio recording`** supported (default:off) 
     - Tello video stream + audio from device microphone for MP4 video format 
