@@ -5,7 +5,7 @@
 ### 1.Settings
  - register Tello drone and configure options
 ### 2.Mission Planner
- - plan a mission controlled by AutoPilot
+ - plan missions controlled by AutoPilot
 ### 2.Controller
  - main controller for Tello control
  - enabled only if all permissions are allowed and Tello is registered (or auto connection is disabled)
@@ -14,4 +14,4 @@
 ### 4.Manual
  - simple manual for functions
 ### 5.Version history
- - show aTelloPilot changes
+ - aTelloPilot changes
