@@ -56,7 +56,7 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
     4. OK to start
 
   - POI Orbiting dialog is shown like the following
-    - Speed : can set orbiting direction (Clock-wise and Count-Clock-wise) and velocity
+    - Speed : orbiting direction (Clock-wise and Count-Clock-wise) and velocity
     - Radius : distance from last POI is shown
       - POI can be added by clicking POI button
     - Pointing : Tello head direction
