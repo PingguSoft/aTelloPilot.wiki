@@ -1,5 +1,5 @@
 # aTelloPilot Vision Tracking
-> **Auto Pilot with camera video stream**
+> **Auto Pilot with camera video stream.**
 > **Features may not work fluently with low tier devices**
 
 ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking.png?raw=true)
