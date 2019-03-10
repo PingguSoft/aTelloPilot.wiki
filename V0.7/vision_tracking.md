@@ -27,7 +27,7 @@
     ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object1.png?raw=true)
     2. click 'GO!!' to start tracking
     ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object3.png?raw=true)
-    3. tracking area is show with white-green rectangle
+    3. tracking area is shown with white-green rectangle
     ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object2.png?raw=true)
 
 ## IMPORTANT

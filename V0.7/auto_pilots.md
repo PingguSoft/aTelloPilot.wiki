@@ -50,8 +50,8 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
   - **Orbiting is circling the POI with constant speed and radius**
     ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting3.png?raw=true)
   - **Howto**
-    1. move the Tello where you want to orbiting (POI) and click POI button (POI is added)
-    2. move the Tello where you want to start orbiting and click POI Orbiting button in AutoPilots
+    1. move the Tello to where you want to focus (POI) and click POI button (POI is added)
+    2. move the Tello to where you want to start orbiting and click POI Orbiting button in AutoPilots
     3. set the speed, point and mode (radius is calculated automatically)
     4. OK to start
 
