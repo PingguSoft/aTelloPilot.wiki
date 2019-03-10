@@ -1,7 +1,6 @@
 # aTelloPilot Main
 
-
-![init screen](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/init.PNG?raw=true)
+![init screen](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/init.png?raw=true)
 
 ### 1.Settings
  - register Tello drone and configure options
