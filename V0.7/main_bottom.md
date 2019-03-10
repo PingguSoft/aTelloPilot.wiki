@@ -1,6 +1,5 @@
 # aTelloPilot Main Screen (V0.7~)
 
-# More Functions in the bottom
 ![more](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_more.png?raw=true)
 ### 1. Top Buttons On / Off
 - hide/show all buttons on the screen
