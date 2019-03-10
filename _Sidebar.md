@@ -3,7 +3,6 @@
 * **Settings**
   * [Device](https://github.com/PingguSoft/aTelloPilot/wiki/settings_device)
   * [Controller](https://github.com/PingguSoft/aTelloPilot/wiki/settings_controller)
-    * [Supported controllers](https://github.com/PingguSoft/aTelloPilot/wiki/supported_controllers)
   * [Features](https://github.com/PingguSoft/aTelloPilot/wiki/settings_features)
   * [Tello](https://github.com/PingguSoft/aTelloPilot/wiki/settings_tello)
 * **Main Screen**

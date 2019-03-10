@@ -56,6 +56,7 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
     4. OK to start
 
   - POI Orbiting dialog is shown like the following
+    ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting1.png?raw=true)
     - Speed : orbiting direction (Clock-wise and Count-Clock-wise) and velocity
     - Radius : distance from last POI is shown
       - POI can be added by clicking POI button
@@ -66,11 +67,10 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
         - throttle : altitude control
         - roll : speed control
         - pitch : radius control
-    ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting1.png?raw=true)
     - current speed and radius is shown
-    - you can check how it is orbiting with route on
+    - you can check how it is orbiting with route on 
     ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting2.png?raw=true)
- 
+
 
 ## 5.Panorama
   - **take pictures every specific angle while rotating**
