@@ -98,8 +98,14 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
     - position is moved to current drone position if drone moves
 
 ## 7.Mission
-  - pre-defined mission can be loaded
-  ![tap to go](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_mission_load.png?raw=true)
-  - route and mission are shown in the screen
-  - you can start / stop mission with the button
+  - ### CAUTION
+    - ### use this function where is open and no obstacles
+    - ### strong wind may fail the mission
+    - ### no obstacle avoidance in Tello
+
+  - ### Howto
+    - load pre-planned mission
+  ![load mission](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_mission_load.png?raw=true)
+    - route and mission are shown in the screen
+    - you can start / stop the mission
   ![tap to go](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_mission_start.png?raw=true)
