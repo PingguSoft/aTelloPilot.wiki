@@ -11,6 +11,7 @@
   * [Tello Flight Modes](https://github.com/PingguSoft/aTelloPilot/wiki/tello_flight_modes)
   * [AutoPilots](https://github.com/PingguSoft/aTelloPilot/wiki/auto_pilots)
   * [Vision Tracking](https://github.com/PingguSoft/aTelloPilot/wiki/vision_tracking)
+  * [Dialogs & PAD](https://github.com/PingguSoft/aTelloPilot/wiki/main_dialogs)
 * [Mission Planner](https://github.com/PingguSoft/aTelloPilot/wiki/mission_planner)
 * **ETCs.**
   * [FAQ](https://github.com/PingguSoft/aTelloPilot/wiki/FAQ)
