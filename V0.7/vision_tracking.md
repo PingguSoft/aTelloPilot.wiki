@@ -23,12 +23,14 @@
 
 **Object tracking allows you to mark and track a moving object on your mobile device screen.**
   - **Howto**
-    1. set tracking area by dragging the screen, green rectangle is shown
-    ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object1.png?raw=true)
-    2. click 'GO!!' to start tracking
-    ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object3.png?raw=true)
-    3. tracking area is shown with white-green rectangle
-    ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object2.png?raw=true)
+    1. ready to set tracking area
+    ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object_msg_set_area.png?raw=true)
+    2. set tracking area by dragging the screen, green rectangle is shown
+    ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object_area_set.png?raw=true)
+    3. click 'GO!!' to start tracking
+    ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object_go.png?raw=true)
+    4. tracking area is shown with white-green rectangle
+    ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_vision_tracking_object_going.png?raw=true)
 
 ## IMPORTANT
   - #### DO NOT select an area containing small, fine objects (e.g. tree branches and power lines) or transparent objects (e.g. glass or water)
