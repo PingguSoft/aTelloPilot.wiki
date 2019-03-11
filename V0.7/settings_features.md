@@ -6,15 +6,15 @@
  - MP4 : general use (default)
  - h.264 : raw video stream for debugging
 ### b. Audio Recording (available from V 0.5 release)
- - enable recording audio from device mic.
+ - enable audio recording from device mic.
  - only available with MP4 video format
 ### c. TTS
  - Enable/Disable "Text To Speech"
-### d. Homing(RHT) Alt.
+### d. Homing(RTH) Alt.
  - initial altitude before homing
  - zero (0) for current altitude, others for climbing height
 ### e. Video Processing (default : off)
- - this switch is enabling/disabling video processing such as face tracking **(turn it on for face tracking)**
+ - this switch is enabling/disabling video processing such as face tracking **(turn it on for vision tracking)**
  - **video processing requires much cpu power and specific feature Android supports**
  - if the device does not support required feature, this is turned off internally and face tracking is deactivated
  - if your device is slow when it is on, turn it off
