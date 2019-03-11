@@ -2,18 +2,18 @@
 
 ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot.png?raw=true)
 
-# IMPORTANT THING FOR AUTOPILOT
+# IMPORTANT THINGS FOR AUTOPILOT
 - ### Tello and yourself should be aligned when Tello is turned on
-  - Tello doesn't have GPS so it can't provide absolute coordinate
-  - And it doesn't have compass either so it can't provide its absolute heading
+  - Tello doesn't have a GPS module so it can't provide absolute coordinate
+  - And that it doesn't have a compass module either so it can't provide its absolute heading
   - So alignment is required when it is turned on and flight app is started
+
   ![alignment](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_align.png?raw=true)
 
 ## 1.Head Free
->[inav wiki](https://github.com/iNavFlight/inav/wiki/Modes#headfree)
->
 >In this mode, the "head" of the multicopter is always pointing to the same direction as when the feature was activated. 
 This means that when the multicopter rotates around the Z axis (yaw), the controls will always respond according the same "head" direction.With this mode it is easier to control the multicopter, even fly it with the physical head towards you since the controls always respond the same. This is a friendly mode to new users of multicopters and can prevent losing the control when you don't know the head direction. 
+>[inav wiki](https://github.com/iNavFlight/inav/wiki/Modes#headfree)
 
 - ## Advanced headfree mode
   - To work headfree properly, you should not move or turn because drone doesn't know the heading of yourself
@@ -40,19 +40,19 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
 
 ## 3.Return to home
 - **Return to home position (start position)**
- - home position is at the center of the route
+ - home position is where the drone took off 
  - regardless of the Tello heading, it returns to home only if ambient light is bright enough
-   - no gps information available but vision system information used
- - Tello doesn't land, you need to land it manually
+   - no gps information available but vision system information used on Tello
+ - Tello doesn't land when it arrives, you need to land it manually
 
 
 ## 4.POI Orbiting
-  - **Orbiting is circling the POI with constant speed and radius**
+  - **Orbiting is circling the POI(Point Of Interest) with constant speed and radius**
     ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting3.png?raw=true)
   - **Howto**
     1. move the Tello to where you want to focus (POI) and click POI button (POI is added)
     2. move the Tello to where you want to start orbiting and click POI Orbiting button in AutoPilots
-    3. set the speed, point and mode (radius is calculated automatically)
+    3. set the speed, pointing and mode (radius is calculated automatically)
     4. OK to start
 
   - POI Orbiting dialog is shown like the following
@@ -98,7 +98,7 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
     - position is moved to current drone position if drone moves
 
 ## 7.Mission
-  - pre defined mission can be load
+  - pre-defined mission can be load
   ![tap to go](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_mission1.png?raw=true)
   - route and mission are shown in the screen
   - you can start / stop mission with the button
