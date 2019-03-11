@@ -48,7 +48,7 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
 
 ## 4.POI Orbiting
   - **Orbiting is circling the POI(Point Of Interest) with constant speed and radius**
-    ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting3.png?raw=true)
+    ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting_diagram.png?raw=true)
   - **Howto**
     1. move the Tello to where you want to focus (POI) and click POI button (POI is added)
     2. move the Tello to where you want to start orbiting and click POI Orbiting button in AutoPilots
@@ -56,7 +56,7 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
     4. OK to start
 
   - POI Orbiting dialog is shown like the following
-    ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting1.png?raw=true)
+    ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting_dialog.png?raw=true)
     - Speed : orbiting direction (Clock-wise and Count-Clock-wise) and velocity
     - Radius : distance from last POI is shown
       - POI can be added by clicking POI button
@@ -69,7 +69,7 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
         - pitch : radius control
     - current speed and radius is shown
     - you can check how it is orbiting with route on 
-    ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting2.png?raw=true)
+    ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting_route.png?raw=true)
 
 
 ## 5.Panorama
@@ -77,9 +77,9 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
   - aTelloPilot doesn't make a single panorama image with current version
   - panorama images are saved as "xxxx_pano_00.jpg, xxxx_pano_01.jpg .... xxxx_pano_09.jpg"
   - use 3rd party app to stich the saved images
-  ![panorama](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_panorama1.png?raw=true)
+  ![panorama](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_panorama_dialog.png?raw=true)
   - photo cuts are shown in slots like the followings
-  ![panorama](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_panorama2.png?raw=true)
+  ![panorama](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_panorama_cuts.png?raw=true)
 
  
 ## 6.Tap to Go
@@ -98,8 +98,8 @@ This means that when the multicopter rotates around the Z axis (yaw), the contro
     - position is moved to current drone position if drone moves
 
 ## 7.Mission
-  - pre-defined mission can be load
-  ![tap to go](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_mission1.png?raw=true)
+  - pre-defined mission can be loaded
+  ![tap to go](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_mission_load.png?raw=true)
   - route and mission are shown in the screen
   - you can start / stop mission with the button
-  ![tap to go](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_mission2.png?raw=true)
+  ![tap to go](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_mission_start.png?raw=true)
