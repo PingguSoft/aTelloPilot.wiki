@@ -7,12 +7,15 @@
 ### 2. Tello flight mode
 - open Tello flight mode dialog
 - Throw & go, 8D Flips, Up & away, 360, Circle, Bounce
+- [Click here for details](https://github.com/PingguSoft/aTelloPilot/wiki/tello_flight_modes)
 ### 3. Auto Pilots
  - open Auto Pilots dialog
  - Head free, Head Tracking, Return to home, POI Orbiting, Panorama, Tap to go, Mission
+ - [Click here for details](https://github.com/PingguSoft/aTelloPilot/wiki/auto_pilots)
 ### 4. Vision tracking
 - open Vision tracking dialog
 - Face tracking, Object tracking
+ - [Click here for details](https://github.com/PingguSoft/aTelloPilot/wiki/vision_tracking)
 ### 5. Route
 - showing grid and flight map
 ### 6. POI
@@ -58,4 +61,5 @@
    - Tello doesn't have GPS so it can't provide absolute coordinate
    - And it doesn't have compass either so it can't provide absolute its heading
    - So alignment is required when it is turned on and flight app is started
+   
    ![alignment](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_align.png?raw=true)
