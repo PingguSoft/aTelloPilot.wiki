@@ -20,8 +20,8 @@
 - press button for control
 ### 5. Flypad / GameSir device connection
 - visible when flypad or GameSir T1D was registered in the settings
-- connect registered controller
-### 6. Vudeo tuning
+- connect to registered controller
+### 6. Video tuning
 - open Tello video tuning dialog
-- Exposure Value(EV), Video bitrate
+- Exposure Value(EV), Video bitrate can be changed 
 ![video tune](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_video_tuning.png?raw=true)
