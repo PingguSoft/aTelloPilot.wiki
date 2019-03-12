@@ -2,8 +2,8 @@
 
 ### Below dialogs support PAD (joystick) if it is connected
   - ***Items can be selected without touching the screen when the stick is connected***
-  - Pitch : move the item focus up and down
-  - Roll : move the item focus left and right or change the item value
+  - Throttle: move the item focus up and down
+  - Yaw : move the item focus left and right or change the item value
   - A or X button : OK
   - B or Y button : Cancel
   
