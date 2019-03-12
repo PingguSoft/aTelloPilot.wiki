@@ -10,15 +10,18 @@
  - only available with MP4 video format
 ### c. TTS
  - Enable/Disable "Text To Speech"
-### d. Homing(RTH) Alt.
+### d. POI AutoSave
+ - Save POI list automatically when the Tello lands
+ - The list can be loaded in Mission Planner
+### e. Homing(RTH) Alt.
  - initial altitude before homing
  - zero (0) for current altitude, others for climbing height
-### e. Video Processing (default : off)
+### f. Video Processing (default : off)
  - this switch is enabling/disabling video processing such as face tracking **(turn it on for vision tracking)**
  - **video processing requires much cpu power and specific feature Android supports**
  - if the device does not support required feature, this is turned off internally and face tracking is deactivated
  - if your device is slow when it is on, turn it off
-### f. Face Detection library checking
+### g. Face Detection library checking
 - face detection is processed with **Google vision library**
 - Google Play Services has probably not finished loading the required files. 
 - Usually, the download is taken care of at application install time, but this is not guaranteed. 
@@ -31,7 +34,7 @@
         - click storage and clear cache
         - go to aTelloPilot and click the "check" button, it will initiate Google Play Services to download the library
         - after several minute, click the button again to see if it is working well
-### g. RC tuning
+### h. RC tuning
  - RC outputs can be tuned with 'Rate' and 'Expo' for all axis
   - 'Rate' tunes the slope of the line or curve
   - 'Expo' tunes the variation points of the curve
