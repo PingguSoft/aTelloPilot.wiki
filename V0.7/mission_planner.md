@@ -65,7 +65,7 @@
  - ### Orbiting
    - orbiting start from the position
    ![pic](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/mission_plan_orbiting.png?raw=true) 
-   ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting3.png?raw=true)
+   ![orbiting](https://github.com/PingguSoft/aTelloPilot/blob/master/images/V0.7/main_autopilot_orbiting_diagram.png?raw=true)
      - Speed : orbiting direction (Clock-wise and Count-Clock-wise) and velocity
       - Radius : distance from current position to POI (Point Of Interest)
       - Pointing : Tello head direction
